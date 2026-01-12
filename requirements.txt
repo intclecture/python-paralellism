@@ -23,7 +23,7 @@ ptyprocess==0.7.0
 pure-eval==0.2.2
 Pygments==2.15.1
 python-dateutil==2.8.2
-pytube==15.0.0
+pytubefix==10.3.6
 pyzmq==25.1.0
 six==1.16.0
 stack-data==0.6.2
